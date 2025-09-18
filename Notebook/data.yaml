@@ -1,0 +1,12 @@
+train: ./augmented/train/images
+val: ./augmented/val/images
+
+nc: 1
+names: ['sawit']
+
+roboflow:
+  workspace: object-detection-ws-xfquv
+  project: deteksi-sawit-ubvxy-qghds
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/object-detection-ws-xfquv/deteksi-sawit-ubvxy-qghds/dataset/1
